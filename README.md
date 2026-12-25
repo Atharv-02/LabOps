@@ -1,6 +1,6 @@
 # LabOps Guardian
 
-**[Open the live 3D demo](https://zukhriddingit.github.io/LabOps/)** · [Run locally](#run-locally) · [API contract](shared/api_contract.md)
+**[Open the live 3D demo](https://zukhriddingit.github.io/LabOps/)** · [Run locally](#run-locally) · [API Endpoints](shared/api_contract.md)
 
 LabOps Guardian is a voice and text assistant for wet labs. Researchers can track samples, find supplies, and check local procedures while their hands are busy. A 3D dashboard shows where samples are and how long they’ve been on the bench.
 
