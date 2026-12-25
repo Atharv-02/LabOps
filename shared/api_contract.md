@@ -1,4 +1,4 @@
-# LabOps Guardian — Shared API Contract
+# LabOps Guardian — Shared API Endpoints
 
 > **This is the single source of truth.** All three workstreams (Rasa, backend, 3D demo)
 > code against *this file*. Change it here first, then tell the team in chat. Don't
